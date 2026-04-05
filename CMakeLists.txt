@@ -5,6 +5,7 @@ include($ENV{PICO_SDK_PATH}/external/pico_sdk_import.cmake)
 # プロジェクト名
 project(moter_control C CXX ASM)
 
+
 # Pico SDKの初期化
 pico_sdk_init()
 
